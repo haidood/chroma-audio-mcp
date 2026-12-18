@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      mcpUrl:
+        type: string
+        default: "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+        description: "Chroma Audio public Streamable HTTP MCP endpoint."
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/chroma-audio-mcp.mjs"],
+      env: {
+        CHROMA_MCP_URL: config.mcpUrl || "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      }
+    })

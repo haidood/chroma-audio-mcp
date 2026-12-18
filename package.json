@@ -1,0 +1,48 @@
+{
+  "name": "chroma-audio-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) stdio-to-Streamable-HTTP bridge for Chroma Audio -- 24 native Win64 VST3/VST2 plugins (2 free forever, zero iLok, $4.99 singles / $49.50 suite with FOUNDER50).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Chroma Audio (haidood)",
+  "homepage": "https://haidood.github.io/chroma-release/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haidood/chroma-audio-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haidood/chroma-audio-mcp/issues"
+  },
+  "bin": {
+    "chroma-audio-mcp": "./bin/chroma-audio-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/chroma-audio-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "audio-plugins",
+    "vst3",
+    "vst2",
+    "music-production",
+    "synthesizer",
+    "free-vst",
+    "claude",
+    "ai-agents",
+    "cloudflare-workers",
+    "streamable-http"
+  ]
+}
