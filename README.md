@@ -7,7 +7,7 @@ Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio b
 - **Live In-Browser WebAudio A/B Audition Deck**: [Audition Dry/Wet in Browser](https://haidood.github.io/chroma-release/#chroma-ab-deck)
 - **Free VST3 Hub ($0 Forever)**: [ChromaWidener & ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)
 - **GitHub Release (`v2026.12.27`)**: [haidood/chroma-release](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27)
-- **Live Stripe Checkout (`FOUNDER50` 50% Off)**: [$49.50 All-24 Suite (Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FOUNDER50) | [$4.99 Singles & Bundle Router](https://chroma-cdn.chromaaudio.workers.dev/buy)
+- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$39.60 All-24 Suite (Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
 
 ---
 
@@ -133,13 +133,13 @@ Or install the full 24-plugin updater (2 free forever + unrestricted 14-day zero
 scoop install chroma-audio-updater
 ```
 
-### Perpetual Offline Licensing (`FOUNDER50`)
+### Perpetual Offline Licensing (`FIRST20` -- 60% Off, First 20 Buyers)
 
-- **Singles**: `$4.99` with code `FOUNDER50` (standard `$9.99`--`$39.99`)
-- **All-24 Complete Suite**: `$49.50` with code `FOUNDER50` (standard `$99.00`)
-- **Terms**: One-time perpetual license valid on up to 3 Windows machines, activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons.
-- **Direct Stripe Checkout (All-24 Suite, `FOUNDER50` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FOUNDER50
-- **Singles & Bundles Checkout**: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Singles**: Starting at `$3.99` with code `FIRST20` (standard `$9.99`--`$39.99`)
+- **All-24 Complete Suite**: `$39.60` with code `FIRST20` (standard `$99.00`)
+- **Delivery & Guarantee**: Instant `CHRM-V2` perpetual license key shown on screen 1 second after Stripe checkout. Valid on up to 3 Windows machines, activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons, backed by a 14-day money-back guarantee.
+- **Direct Stripe Checkout (All-24 Suite, `FIRST20` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20
+- **Live Audio Demos, Free VST3s & All Singles**: https://haidood.github.io/chroma-release/
 
 ---
 
