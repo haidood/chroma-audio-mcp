@@ -1,13 +1,13 @@
 # Chroma Audio MCP Server
 
-Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **Chroma Audio** -- 24 native 64-bit Windows VST3/VST2 studio plugins compiled in C++ (2 free forever, unrestricted 14-day zero-signup trials, zero iLok, perpetual offline licensing).
+Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **Chroma Audio** -- 26 native 64-bit Windows VST3/VST2 studio plugins PLUS 12 Universal macOS Audio Units (AUv2) & 11 Universal VST3s (Apple Silicon M1-M4 + Intel, 12/12 `auval -v` & 47/47 Steinberg VST3 validated), compiled in C++ with permanently free tools, unrestricted 14-day zero-signup trials, zero iLok, and perpetual offline licensing.
 
 - **Remote Streamable HTTP Endpoint**: `https://chroma-cdn.chromaaudio.workers.dev/mcp` (public, read-only, zero auth required)
-- **Live 32-Second C++ DSP Video Showcase**: [Watch MP4](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4)
-- **Live In-Browser WebAudio A/B Audition Deck**: [Audition Dry/Wet in Browser](https://haidood.github.io/chroma-release/#chroma-ab-deck)
-- **Free VST3 Hub ($0 Forever)**: [ChromaWidener & ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)
-- **GitHub Release (`v2026.12.27`)**: [haidood/chroma-release](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27)
-- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$39.60 All-24 Suite (Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
+- **Universal macOS AUv2 + VST3 Release (`v2026.12.28-macos`)**: [12 AUv2 DMG](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_AU_Suite.dmg) | [11 VST3 DMG](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_VST3_Suite.dmg) | [Free Forever Mac ChromaWidener ZIP](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip)
+- **Official Electronic Press Kit & Audio Demos**: [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4) | [In-Browser WebAudio A/B Deck](https://haidood.github.io/chroma-release/#chroma-ab-deck)
+- **Free VST3 & AU Hub ($0 Forever)**: [ChromaWidener (Win+Mac) & ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)
+- **GitHub Releases**: [macOS `v2026.12.28-macos`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.28-macos) | [Win64 `v2026.12.27`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27)
+- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$39.60 Complete Suite Win+Mac (Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
 
 ---
 
@@ -116,7 +116,7 @@ All tools are public, read-only, and idempotent (`readOnlyHint: true`, `destruct
 
 ### Permanently Free ($0 Forever, Zero Signup)
 
-- **ChromaWidener** -- Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor (`Windows x64 VST3/VST2`).
+- **ChromaWidener** -- Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor (`Windows x64 VST3/VST2 & Universal macOS AUv2/VST3` -- [macOS ZIP](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip)).
 - **ChromaTransientShaper** -- Zero-latency drum and percussion punch/sustain shaper with a live dual-trace envelope scope (`Windows x64 VST3/VST2`).
 - **Chroma Pocket** -- Free 8-track browser and mobile synth, drum machine, chord sketchpad, and MIDI exporter (`Web PWA / Android APK / iOS AltStore`).
 
@@ -136,8 +136,8 @@ scoop install chroma-audio-updater
 ### Perpetual Offline Licensing (`FIRST20` -- 60% Off, First 20 Buyers)
 
 - **Singles**: Starting at `$3.99` with code `FIRST20` (standard `$9.99`--`$39.99`)
-- **All-24 Complete Suite**: `$39.60` with code `FIRST20` (standard `$99.00`)
-- **Delivery & Guarantee**: Instant `CHRM-V2` perpetual license key shown on screen 1 second after Stripe checkout. Valid on up to 3 Windows machines, activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons, backed by a 14-day money-back guarantee.
+- **Complete Suite (26 Win64 + 12 Universal macOS AUv2 & 11 VST3)**: `$39.60` with code `FIRST20` (standard `$99.00`)
+- **Delivery & Guarantee**: Instant `CHRM-V2` perpetual license key shown on screen 1 second after Stripe checkout. Valid on up to 3 machines (Windows & macOS), activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons, backed by a 14-day money-back guarantee.
 - **Direct Stripe Checkout (All-24 Suite, `FIRST20` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20
 - **Live Audio Demos, Free VST3s & All Singles**: https://haidood.github.io/chroma-release/
 
