@@ -7,7 +7,7 @@ Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio b
 - **Official Electronic Press Kit & Audio Demos**: [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4) | [In-Browser WebAudio A/B Deck](https://haidood.github.io/chroma-release/#chroma-ab-deck)
 - **Free VST3 & AU Hub ($0 Forever)**: [ChromaWidener (Win+Mac) & ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)
 - **GitHub Releases**: [macOS `v2026.12.28-macos`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.28-macos) | [Win64 `v2026.12.27`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27)
-- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$39.60 Complete Suite Win+Mac (Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
+- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$15.00 48h Flash Complete Suite Win+Mac (FLASH15 Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FLASH15) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
 
 ---
 
@@ -136,9 +136,9 @@ scoop install chroma-audio-updater
 ### Perpetual Offline Licensing (`FIRST20` -- 60% Off, First 20 Buyers)
 
 - **Singles**: Starting at `$3.99` with code `FIRST20` (standard `$9.99`--`$39.99`)
-- **Complete Suite (26 Win64 + 12 Universal macOS AUv2 & 11 VST3)**: `$39.60` with code `FIRST20` (standard `$99.00`)
+- **Complete Suite (26 Win64 + 12 Universal macOS AUv2 & 11 VST3)**: `$15.00` flat 48h flash with code `FLASH15` (85% off `$99.00`, 50 seats)
 - **Delivery & Guarantee**: Instant `CHRM-V2` perpetual license key shown on screen 1 second after Stripe checkout. Valid on up to 3 machines (Windows & macOS), activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons, backed by a 14-day money-back guarantee.
-- **Direct Stripe Checkout (All-24 Suite, `FIRST20` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20
+- **Direct Stripe Checkout (All-24 Suite, `FIRST20` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FLASH15
 - **Live Audio Demos, Free VST3s & All Singles**: https://haidood.github.io/chroma-release/
 
 ---
