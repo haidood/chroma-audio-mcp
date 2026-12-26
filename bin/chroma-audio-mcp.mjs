@@ -10,7 +10,7 @@
 import readline from "node:readline";
 
 const DEFAULT_MCP_URL = "https://chroma-cdn.chromaaudio.workers.dev/mcp";
-const PKG_VERSION = "1.0.0";
+const PKG_VERSION = "1.1.0";
 const DEBUG = process.env.CHROMA_MCP_DEBUG === "1";
 
 function parseArgs(argv) {
