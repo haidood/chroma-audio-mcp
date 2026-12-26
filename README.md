@@ -1,15 +1,24 @@
 # Chroma Audio MCP Server
 
-Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **Chroma Audio** -- 26 native 64-bit Windows VST3/VST2 studio plugins PLUS 12 Universal macOS Audio Units (AUv2) & 11 Universal VST3s (Apple Silicon M1-M4 + Intel, 12/12 `auval -v` & 47/47 Steinberg VST3 validated), compiled in C++ with permanently free tools, unrestricted 14-day zero-signup trials, zero iLok, and perpetual offline licensing.
+Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **Chroma Audio**: 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins (26 Win64 VST3/VST2 plus 12 Universal macOS AUv2 and 11 Universal VST3 plugins, Apple Silicon M1-M4 and Intel, 12/12 `auval -v` and 47/47 Steinberg VST 3.8.1 validated). Compiled in native C++ with 6 permanently free plugins plus Chroma Pocket, a zero-install browser DSP bench, the BandLab January 22 Escape Kit, unrestricted 14-day zero-signup trials, zero iLok, and a $15 flat lifetime suite license.
 
-- **Remote Streamable HTTP Endpoint**: `https://chroma-cdn.chromaaudio.workers.dev/mcp` (public, read-only, zero auth required)
+- **Remote Streamable HTTP Endpoint**: `https://chroma-cdn.chromaaudio.workers.dev/mcp` (public, read-only, zero auth required, 8 tools, 3 resources)
+- **Zero-Install Browser DSP Bench (`/demo`)**: [Audition local WAV/MP3 files in-browser via WebAudio with zero upload](https://chroma-cdn.chromaaudio.workers.dev/demo)
+- **BandLab Jan 22 Escape Kit (`/bandlab`)**: [Step-by-step cloud-to-local migration guide and free offline plugin pack](https://chroma-cdn.chromaaudio.workers.dev/bandlab)
+- **6 Permanently Free Plugins + Chroma Pocket ($0 Forever)**: [Free VST3 and AU Hub](https://haidood.github.io/chroma-release/free-vst-plugins/) | [Chroma Pocket Browser/Mobile Studio](https://haidood.github.io/chroma-release/pocket/)
 - **Universal macOS AUv2 + VST3 Release (`v2026.12.28-macos`)**: [12 AUv2 DMG](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_AU_Suite.dmg) | [11 VST3 DMG](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_VST3_Suite.dmg) | [Free Forever Mac ChromaWidener ZIP](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip)
-- **Official Electronic Press Kit & Audio Demos**: [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4) | [In-Browser WebAudio A/B Deck](https://haidood.github.io/chroma-release/#chroma-ab-deck)
-- **Free VST3 & AU Hub ($0 Forever)**: [ChromaWidener (Win+Mac) & ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)
+- **Complete 38-Plugin Win64 + macOS Lifetime Suite ($15 Flat)**: [Direct $15 Flat Lifetime Checkout](https://chroma-cdn.chromaaudio.workers.dev/buy) | [Full Catalog and Demos](https://haidood.github.io/chroma-release/)
 - **GitHub Releases**: [macOS `v2026.12.28-macos`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.28-macos) | [Win64 `v2026.12.27`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27)
-- **Live Stripe Checkout (`FIRST20` 60% Off -- First 20 Buyers)**: [$15.00 48h Flash Complete Suite Win+Mac (FLASH15 Pre-Applied)](https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FLASH15) | [$3.99 Singles & Full Catalog](https://haidood.github.io/chroma-release/)
+- **Official Electronic Press Kit & Video**: [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4)
 
----
+## Glama MCP Directory
+
+[![haidood/chroma-audio-mcp MCP server](https://glama.ai/mcp/servers/haidood/chroma-audio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haidood/chroma-audio-mcp)
+[![Chroma Audio MCP connector](https://glama.ai/mcp/connectors/io.github.haidood/chroma-audio-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.haidood/chroma-audio-mcp)
+
+Try Chroma Audio MCP online before installing:
+- Browse all 8 tool schemas and inspect the live quality score on the [Glama MCP Server listing](https://glama.ai/mcp/servers/haidood/chroma-audio-mcp) or the [Glama Remote MCP Connector listing](https://glama.ai/mcp/connectors/io.github.haidood/chroma-audio-mcp).
+- Test live read-only tool calls directly in your browser using the [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Instant Remote Setup (Zero Install)
 
@@ -67,8 +76,6 @@ Or run the bridge directly via `npx` from GitHub:
 }
 ```
 
----
-
 ## Local Stdio-to-HTTP Bridge
 
 `bin/chroma-audio-mcp.mjs` is a zero-dependency Node 18+ JSON-RPC 2.0 stdio bridge that forwards newline-delimited MCP requests directly to the Cloudflare Workers Streamable HTTP endpoint (`https://chroma-cdn.chromaaudio.workers.dev/mcp`).
@@ -76,49 +83,47 @@ Or run the bridge directly via `npx` from GitHub:
 ### Quick Local Smoke Test
 
 ```bash
-printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"smoke","version":"1.0.0"}}}\n{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}\n' | node ./bin/chroma-audio-mcp.mjs
+printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"smoke","version":"1.0.0"}}}
+{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}
+' | node ./bin/chroma-audio-mcp.mjs
 ```
 
-### Configuration
+### Environment Configuration
 
-- `CHROMA_MCP_URL` -- Override the upstream Streamable HTTP URL (default: `https://chroma-cdn.chromaaudio.workers.dev/mcp`).
-- `CHROMA_MCP_DEBUG=1` -- Write bridge diagnostics to `stderr` while keeping `stdout` strictly valid JSON-RPC.
-- `--url <endpoint>` -- CLI flag equivalent of `CHROMA_MCP_URL`.
+- `CHROMA_MCP_URL`: Override the upstream Streamable HTTP URL (default: `https://chroma-cdn.chromaaudio.workers.dev/mcp`).
+- `CHROMA_MCP_DEBUG=1`: Write bridge diagnostics to `stderr` while keeping `stdout` strictly valid JSON-RPC.
 
----
+## Available MCP Tools (8)
 
-## Available MCP Tools (6)
-
-All tools are public, read-only, and idempotent (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`).
+All 8 tools are public, read-only, and idempotent (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`).
 
 | Tool | Parameters | Description |
-| --- | --- | --- |
-| `search_chroma_plugins` | `query?` (string), `free_only?` (boolean), `max_price_usd?` (number) | Search all 24 Chroma Audio Windows VST3/VST2 plugins by name, DSP role, price ceiling, or free-forever status (supports English, Chinese, Japanese, and Spanish queries). |
-| `recommend_plugin_chain` | `goal` (string, required) | Build a curated Chroma Audio signal chain for a production goal (such as vocals, punchy drums, mastering loudness, bass/808, synths, or free starter) with bundle deal recommendations. |
-| `calculate_bundle_quote` | `plugins` (string[], required) | Calculate exact pricing for selected plugins and compare against specialist bundles and the perpetual All-Access Suite (3 workstations, zero subscriptions). |
-| `get_free_downloads` | none | Return direct Cloudflare R2 CDN links for the permanently free plugins (`ChromaWidener`, `ChromaTransientShaper`), macOS AUv2 beta, `Chroma Pocket` (free Web/Android/iOS synth), and 14-day no-signup trials. |
-| `get_verification_proofs` | none | Return SHA-256 checksums and exact byte sizes for every CDN binary plus Steinberg VST 3.8.1 validator reports and multi-rate CPU benchmark JSON. |
-| `get_live_traction_stats` | none | Return real-time Cloudflare D1 download counts, unique daily visitors, format breakdown, and AI agent query telemetry. |
-
----
+| :--- | :--- | :--- |
+| `search_chroma_plugins` | `query?` (string), `free_only?` (boolean), `max_price_usd?` (number) | Search all 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 Chroma Audio plugins by name, DSP role, price ceiling, or free-forever status (supports English, Chinese, Japanese, and Spanish terms). |
+| `recommend_plugin_chain` | `goal` (string, required) | Build a curated Chroma Audio plugin chain for a specific production goal (vocals, drums, mastering, bass/808, synths, free starter). |
+| `calculate_bundle_quote` | `plugins` (string[], required) | Calculate exact cost of selected Chroma Audio plugins and compare singles against the $15 flat lifetime All-Access Suite (38 Win64 + macOS plugins, offline keys, zero subscription). |
+| `get_free_downloads` | none | Get direct Cloudflare R2 CDN links for the 6 permanently free plugins, Universal macOS AU/VST3 suites, Chroma Pocket free phone/browser synth, zero-install `/demo` browser DSP bench, and the BandLab 2027 Escape Kit (`/bandlab`). |
+| `get_verification_proofs` | none | Get SHA-256 checksums and byte sizes for every R2 binary plus direct URLs to Steinberg VST 3.8.1 validator reports and multi-rate Ryzen benchmark JSON. |
+| `get_live_traction_stats` | none | Get real-time D1 download counts, unique daily visitors, format breakdown, day-0 telemetry scope, and AI agent query metrics. |
+| `get_plugin_details` | `plugin_id` (string, required) | Fetch the complete spec sheet for a single named Chroma Audio plugin including DSP architecture, Win64 and macOS formats, pricing, audio demo URL, and direct download/checkout links. |
+| `list_bundles_and_licensing` | none | List all Chroma Audio licensing tiers, bundles, permanent freeware (6 plugins plus Chroma Pocket), the free all-access pass through 01/05/2027, the $15 flat lifetime checkout, and the January 22, 2027 BandLab Studio paywall escape kit. |
 
 ## Available MCP Resources (3)
 
 | URI | MIME Type | Contents |
-| --- | --- | --- |
-| `chroma://catalog` | `application/json` | Full structured JSON catalog of all 24 Chroma Audio plugins, categories, presets, and links. |
+| :--- | :--- | :--- |
+| `chroma://catalog` | `application/json` | Full structured JSON catalog of all 38 Win64 and Universal macOS Chroma Audio plugins, categories, presets, and links. |
 | `chroma://checksums` | `application/json` | SHA-256 checksums, byte lengths, and Steinberg VST 3.8.1 validator evidence. |
 | `chroma://llms` | `text/markdown` | Concise `llms.txt` markdown index for AI coding and discovery agents. |
 
----
-
-## Free Plugins, Scoop Install & Licensing
+## Free Plugins, Browser Tools, Scoop Install & Licensing
 
 ### Permanently Free ($0 Forever, Zero Signup)
 
-- **ChromaWidener** -- Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor (`Windows x64 VST3/VST2 & Universal macOS AUv2/VST3` -- [macOS ZIP](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip)).
-- **ChromaTransientShaper** -- Zero-latency drum and percussion punch/sustain shaper with a live dual-trace envelope scope (`Windows x64 VST3/VST2`).
-- **Chroma Pocket** -- Free 8-track browser and mobile synth, drum machine, chord sketchpad, and MIDI exporter (`Web PWA / Android APK / iOS AltStore`).
+- **6 Permanently Free Desktop Plugins**: `ChromaWidener` (Win64 VST3/VST2 and Universal macOS AUv2/VST3), `ChromaTransientShaper`, `ChromaDarkHeart`, `ChromaShave`, `ChromaVerb`, and `ChromaDelay` ([Free VST3 & AU Hub](https://haidood.github.io/chroma-release/free-vst-plugins/)).
+- **Chroma Pocket**: Free 8-track browser and mobile beat studio, synthesizer, drum machine, and DAW MIDI exporter with zero login and zero ads ([Web PWA / Android APK / iOS AltStore](https://haidood.github.io/chroma-release/pocket/)).
+- **Zero-Install Browser DSP Bench (`/demo`)**: Drop local WAV or MP3 files into the browser to audition WebAudio DSP processing with zero file upload ([Open `/demo`](https://chroma-cdn.chromaaudio.workers.dev/demo)).
+- **BandLab Jan 22 Escape Kit (`/bandlab`)**: Free cloud-to-local migration checklist, offline DAW alternatives, and zero-signup plugin downloads ([Open `/bandlab`](https://chroma-cdn.chromaaudio.workers.dev/bandlab)).
 
 ### Install Free VST3s on Windows via Scoop
 
@@ -127,21 +132,17 @@ scoop bucket add chroma https://github.com/haidood/scoop-chroma-audio
 scoop install chromawidener chromatransientshaper
 ```
 
-Or install the full 24-plugin updater (2 free forever + unrestricted 14-day zero-signup trials on all paid plugins):
+Or install the full suite installer and updater (permanently free plugins plus unrestricted 14-day zero-signup trials on paid plugins):
 
 ```powershell
 scoop install chroma-audio-updater
 ```
 
-### Perpetual Offline Licensing (`FIRST20` -- 60% Off, First 20 Buyers)
+### Perpetual Offline Licensing ($15 Flat Lifetime)
 
-- **Singles**: Starting at `$3.99` with code `FIRST20` (standard `$9.99`--`$39.99`)
-- **Complete Suite (26 Win64 + 12 Universal macOS AUv2 & 11 VST3)**: `$15.00` flat 48h flash with code `FLASH15` (85% off `$99.00`, 50 seats)
-- **Delivery & Guarantee**: Instant `CHRM-V2` perpetual license key shown on screen 1 second after Stripe checkout. Valid on up to 3 machines (Windows & macOS), activates once and runs 100% offline forever. No subscriptions, no iLok, no background license daemons, backed by a 14-day money-back guarantee.
-- **Direct Stripe Checkout (All-24 Suite, `FIRST20` pre-applied)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FLASH15
-- **Live Audio Demos, Free VST3s & All Singles**: https://haidood.github.io/chroma-release/
-
----
+- **Complete 38-Plugin Win64 + Universal macOS Suite**: **$15.00 flat one-time payment** (zero subscription, zero iLok, perpetual offline `CHRM-V2` key valid on up to 3 Windows or macOS machines, backed by a 14-day money-back guarantee).
+- **Direct $15 Flat Lifetime Checkout**: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Live Audio Demos, Free Downloads & Full Catalog**: https://haidood.github.io/chroma-release/
 
 ## Machine-Readable Discovery Files
 
@@ -153,4 +154,4 @@ scoop install chroma-audio-updater
 
 ## License
 
-MIT -- see [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE).
