@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.haidood/chroma-audio-mcp",
   "title": "Chroma Audio Suite MCP Server",
-  "description": "Search 24 Win64 VST3/VST2 plugins, build signal chains, quote bundles, and fetch SHA-256 proofs.",
-  "version": "1.0.0",
+  "description": "8-tool MCP server for 38 Win64/macOS VST3/AU plugins, 6 freebies, /demo, /bandlab, and $15 suite.",
+  "version": "1.1.0",
   "websiteUrl": "https://haidood.github.io/chroma-release/",
   "repository": {
     "url": "https://github.com/haidood/chroma-audio-mcp",
