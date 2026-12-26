@@ -1,8 +1,8 @@
 {
   "name": "chroma-audio-mcp",
   "displayName": "Chroma Audio Suite MCP",
-  "version": "1.1.0",
-  "description": "8-tool public read-only MCP server for searching 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, recommending signal chains, comparing $0/$5/$15 licensing, and fetching SHA-256 verification proofs.",
+  "version": "1.2.0",
+  "description": "8-tool public read-only MCP server for searching 25 Win64 VST3/VST2 and 12 Universal macOS AU/11 VST3 studio plugins, 5 free plugins, Homebrew/Scoop installs, 4 CC0 packs, $0/$5/$10/$15 licensing, and SHA-256 verification proofs.",
   "author": {
     "name": "Chroma Audio (haidood)",
     "url": "https://github.com/haidood"

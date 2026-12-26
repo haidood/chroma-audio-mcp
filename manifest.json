@@ -1,0 +1,38 @@
+{
+  "manifest_version": "0.3",
+  "name": "chroma-audio-mcp",
+  "display_name": "Chroma Audio Suite MCP",
+  "version": "1.2.0",
+  "description": "8-tool read-only MCP server for 25 Win64 VST3/VST2 and 12 Universal macOS AUv2 / 11 VST3 audio plugins, 5 free plugins, Homebrew/Scoop installs, 4 CC0 packs, $0/$5/$10/$15 bundle quotes, and SHA-256 proofs.",
+  "author": {
+    "name": "Chroma Audio (haidood)",
+    "url": "https://github.com/haidood"
+  },
+  "homepage": "https://haidood.github.io/chroma-release/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haidood/chroma-audio-mcp"
+  },
+  "icon": "assets/icon-400.png",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/chroma-audio-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/chroma-audio-mcp.mjs"
+      ]
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "license": "MIT"
+}

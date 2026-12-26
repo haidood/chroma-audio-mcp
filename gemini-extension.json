@@ -1,7 +1,7 @@
 {
   "name": "chroma-audio-mcp",
-  "version": "1.1.0",
-  "description": "8-tool public read-only MCP server for 38 native Win64 and Universal macOS VST3/AU audio plugins, free downloads, /demo, /bandlab, and $0/$5/$15 licensing.",
+  "version": "1.2.0",
+  "description": "8-tool public read-only MCP server for 25 Win64 + 12 macOS AU/11 VST3 audio plugins, 5 free plugins, Homebrew/Scoop installs, 4 CC0 packs, 3 browser tools, /demo, /bandlab, and $0/$5/$15 licensing.",
   "mcpServers": {
     "chroma-audio": {
       "command": "node",
