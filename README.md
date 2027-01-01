@@ -2,16 +2,16 @@
 
 Official Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **Chroma Audio**: 25 native Win64 VST3/VST2 plugins plus 12 Universal macOS AUv2 and 11 Universal macOS VST3 plugins (Apple Silicon M1-M4 and Intel, 12/12 `auval -v` and 47/47 Steinberg VST 3.8.1 validated). Compiled in native C++ with 5 free forever plugins (`$0`) plus Chroma Pocket, 4 free CC0 sample/MIDI/IR/template packs, 3 free browser studio tools, Homebrew and Scoop package managers, the Indie Mix Pack (`$5` one-time), a `$10` Indie-to-Suite Upgrade, the Complete Suite (`$15` one-time), unrestricted 14-day zero-signup trials, and zero iLok.
 
-- **Remote Streamable HTTP Endpoint**: `https://chroma-cdn.chromaaudio.workers.dev/mcp` (public, read-only, zero auth required, 8 tools, 3 resources)
+- **Remote Streamable HTTP Endpoint**: `https://chromaaudiosuite.com/mcp` (public, read-only, zero auth required, 8 tools, 3 resources)
 - **GitHub Releases**: [Win64 `v2026.12.26`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.26) | [macOS `v2026.12.28-macos`](https://github.com/haidood/chroma-release/releases/tag/v2026.12.28-macos)
 - **Package Managers**: [Homebrew Tap (`haidood/homebrew-chroma-audio`)](https://github.com/haidood/homebrew-chroma-audio) | [Scoop Bucket (`haidood/scoop-chroma-audio`)](https://github.com/haidood/scoop-chroma-audio)
 - **5 Free Forever Plugins + Chroma Pocket (`$0`)**: [Free VST3 and AU Hub](https://haidood.github.io/chroma-release/free-vst-plugins/) | [Chroma Pocket Browser/Mobile Studio](https://haidood.github.io/chroma-release/pocket/)
-- **4 Free CC0 Packs (`$0`)**: [50 Free MIDI (`/packs/midi`)](https://chroma-cdn.chromaaudio.workers.dev/packs/midi) | [45 Free Drums (`/packs/drums`)](https://chroma-cdn.chromaaudio.workers.dev/packs/drums) | [16 Studio IRs (`/packs/irs`)](https://chroma-cdn.chromaaudio.workers.dev/packs/irs) | [DAW Templates (`/packs/templates`)](https://chroma-cdn.chromaaudio.workers.dev/packs/templates)
+- **4 Free CC0 Packs (`$0`)**: [50 Free MIDI (`/packs/midi`)](https://chromaaudiosuite.com/packs/midi) | [45 Free Drums (`/packs/drums`)](https://chromaaudiosuite.com/packs/drums) | [16 Studio IRs (`/packs/irs`)](https://chromaaudiosuite.com/packs/irs) | [DAW Templates (`/packs/templates`)](https://chromaaudiosuite.com/packs/templates)
 - **3 Free Browser Tools (`$0`)**: [Mix Doctor (`/tools/mix-doctor/`)](https://haidood.github.io/chroma-release/tools/mix-doctor/) | [Studio Calc (`/tools/studio-calc/`)](https://haidood.github.io/chroma-release/tools/studio-calc/) | [7-Genre A/B Matrix (`/tools/ab-matrix/`)](https://haidood.github.io/chroma-release/tools/ab-matrix/)
-- **Browser DSP Bench (`/demo`) and BandLab 2027 Hub (`/bandlab`)**: [WebAudio DSP Bench (`/demo`)](https://chroma-cdn.chromaaudio.workers.dev/demo) | [BandLab 2027 Migration Hub (`/bandlab`)](https://chroma-cdn.chromaaudio.workers.dev/bandlab)
-- **Universal macOS AUv2 + VST3 Downloads (`v2026.12.28-macos`)**: [12 AUv2 Suite](https://chroma-cdn.chromaaudio.workers.dev/download/macosau) | [11 VST3 Suite](https://chroma-cdn.chromaaudio.workers.dev/download/macosvst3) | [Free macOS ChromaWidener](https://chroma-cdn.chromaaudio.workers.dev/download/macoswidener)
-- **Pricing (`$0 / $5 / $10 / $15`)**: [Free Forever (`$0`)](https://haidood.github.io/chroma-release/free-vst-plugins/) | [Indie Mix Pack (`$5`)](https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5) | [Upgrade to Complete Suite (`$10`)](https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-UPGRADE-10) | [Complete Suite (`$15`)](https://chroma-cdn.chromaaudio.workers.dev/buy) | [Free Holiday Pass (Through Jan 5)](https://chroma-cdn.chromaaudio.workers.dev/xmas)
-- **Press Kit, Showcase and Community**: [Full Catalog and Demos](https://haidood.github.io/chroma-release/) | [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chroma-cdn.chromaaudio.workers.dev/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4) | [Chroma Audio Discord](https://discord.gg/PkSZBJ6uTU)
+- **Browser DSP Bench (`/demo`) and BandLab 2027 Hub (`/bandlab`)**: [WebAudio DSP Bench (`/demo`)](https://chromaaudiosuite.com/demo) | [BandLab 2027 Migration Hub (`/bandlab`)](https://chromaaudiosuite.com/bandlab)
+- **Universal macOS AUv2 + VST3 Downloads (`v2026.12.28-macos`)**: [12 AUv2 Suite](https://chromaaudiosuite.com/download/macosau) | [11 VST3 Suite](https://chromaaudiosuite.com/download/macosvst3) | [Free macOS ChromaWidener](https://chromaaudiosuite.com/download/macoswidener)
+- **Pricing (`$0 / $5 / $10 / $15`)**: [Free Forever (`$0`)](https://haidood.github.io/chroma-release/free-vst-plugins/) | [Indie Mix Pack (`$5`)](https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5) | [Upgrade to Complete Suite (`$10`)](https://chromaaudiosuite.com/buy?sku=CHRM-UPGRADE-10) | [Complete Suite (`$15`)](https://chromaaudiosuite.com/buy) | [Free Holiday Pass (Through Jan 5)](https://chromaaudiosuite.com/xmas)
+- **Press Kit, Showcase and Community**: [Full Catalog and Demos](https://haidood.github.io/chroma-release/) | [Press Hub](https://haidood.github.io/chroma-release/press/) | [32s C++ DSP Video](https://chromaaudiosuite.com/assets/videos/ChromaAudio_Suite_Showcase_16x9.mp4) | [Chroma Audio Discord](https://discord.gg/PkSZBJ6uTU)
 
 ## Glama MCP Directory
 
@@ -24,7 +24,7 @@ Try Chroma Audio MCP online before installing:
 
 ## Instant Remote Setup (Zero Install)
 
-Connect any Streamable HTTP-capable MCP client directly to `https://chroma-cdn.chromaaudio.workers.dev/mcp` with no API keys or login.
+Connect any Streamable HTTP-capable MCP client directly to `https://chromaaudiosuite.com/mcp` with no API keys or login.
 
 ### Cursor (`.cursor/mcp.json`)
 
@@ -32,7 +32,7 @@ Connect any Streamable HTTP-capable MCP client directly to `https://chroma-cdn.c
 {
   "mcpServers": {
     "chroma-audio": {
-      "url": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      "url": "https://chromaaudiosuite.com/mcp"
     }
   }
 }
@@ -44,7 +44,7 @@ Connect any Streamable HTTP-capable MCP client directly to `https://chroma-cdn.c
 {
   "mcpServers": {
     "chroma-audio": {
-      "serverUrl": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      "serverUrl": "https://chromaaudiosuite.com/mcp"
     }
   }
 }
@@ -80,7 +80,7 @@ Or run the bridge directly via `npx` from GitHub:
 
 ## Local Stdio-to-HTTP Bridge
 
-`bin/chroma-audio-mcp.mjs` is a zero-dependency Node 18+ JSON-RPC 2.0 stdio bridge that forwards newline-delimited MCP requests directly to the Cloudflare Workers Streamable HTTP endpoint (`https://chroma-cdn.chromaaudio.workers.dev/mcp`).
+`bin/chroma-audio-mcp.mjs` is a zero-dependency Node 18+ JSON-RPC 2.0 stdio bridge that forwards newline-delimited MCP requests directly to the Cloudflare Workers Streamable HTTP endpoint (`https://chromaaudiosuite.com/mcp`).
 
 ### Quick Local Smoke Test
 
@@ -92,7 +92,7 @@ printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion
 
 ### Environment Configuration
 
-- `CHROMA_MCP_URL`: Override the upstream Streamable HTTP URL (default: `https://chroma-cdn.chromaaudio.workers.dev/mcp`).
+- `CHROMA_MCP_URL`: Override the upstream Streamable HTTP URL (default: `https://chromaaudiosuite.com/mcp`).
 - `CHROMA_MCP_DEBUG=1`: Write bridge diagnostics to `stderr` while keeping `stdout` strictly valid JSON-RPC.
 
 ## Available MCP Tools (8)
@@ -156,34 +156,34 @@ scoop install chroma-audio-updater
 
 ### Permanently Free (`$0` Forever, Zero Signup)
 
-- **5 Free Forever Desktop Plugins (`$0`)**: `ChromaWidener` (Win64 VST3/VST2 and Universal macOS AUv2/VST3 via [macOS download](https://chroma-cdn.chromaaudio.workers.dev/download/macoswidener)), `ChromaTransientShaper`, `ChromaShave` (Win64 + macOS), `ChromaMirror`, and `Chroma27` ([Free VST3 and AU Hub](https://haidood.github.io/chroma-release/free-vst-plugins/)).
+- **5 Free Forever Desktop Plugins (`$0`)**: `ChromaWidener` (Win64 VST3/VST2 and Universal macOS AUv2/VST3 via [macOS download](https://chromaaudiosuite.com/download/macoswidener)), `ChromaTransientShaper`, `ChromaShave` (Win64 + macOS), `ChromaMirror`, and `Chroma27` ([Free VST3 and AU Hub](https://haidood.github.io/chroma-release/free-vst-plugins/)).
 - **Chroma Pocket**: Free 8-track browser and mobile synth, drum machine, and DAW MIDI exporter with zero login and zero ads ([Web PWA / Android APK / iOS AltStore](https://haidood.github.io/chroma-release/pocket/)).
 - **4 Free CC0 Studio Packs (`$0`, direct ZIP downloads)**:
-  - **50 Free MIDI Starter Pack**: https://chroma-cdn.chromaaudio.workers.dev/packs/midi
-  - **45 Compiled Drum Kit WAVs**: https://chroma-cdn.chromaaudio.workers.dev/packs/drums
-  - **16 Free Studio Impulse Responses (IRs)**: https://chroma-cdn.chromaaudio.workers.dev/packs/irs
-  - **DAW Routing Templates**: https://chroma-cdn.chromaaudio.workers.dev/packs/templates
+  - **50 Free MIDI Starter Pack**: https://chromaaudiosuite.com/packs/midi
+  - **45 Compiled Drum Kit WAVs**: https://chromaaudiosuite.com/packs/drums
+  - **16 Free Studio Impulse Responses (IRs)**: https://chromaaudiosuite.com/packs/irs
+  - **DAW Routing Templates**: https://chromaaudiosuite.com/packs/templates
 - **3 Free Browser Studio Tools (`$0`, client-side, zero upload)**:
   - **Mix Doctor (LUFS and Phase Analyzer)**: https://haidood.github.io/chroma-release/tools/mix-doctor/
   - **Studio Calc (BPM Delay and 808 Hz Calculator)**: https://haidood.github.io/chroma-release/tools/studio-calc/
   - **7-Genre A/B Matrix**: https://haidood.github.io/chroma-release/tools/ab-matrix/
-- **Browser DSP Bench (`/demo`)**: Drop local WAV or MP3 files into the browser to audition WebAudio DSP processing with zero file upload ([Open `/demo`](https://chroma-cdn.chromaaudio.workers.dev/demo)).
-- **BandLab 2027 Migration Hub (`/bandlab`)**: Free cloud-to-local migration checklist, offline DAW alternatives, and zero-signup plugin downloads ([Open `/bandlab`](https://chroma-cdn.chromaaudio.workers.dev/bandlab)).
+- **Browser DSP Bench (`/demo`)**: Drop local WAV or MP3 files into the browser to audition WebAudio DSP processing with zero file upload ([Open `/demo`](https://chromaaudiosuite.com/demo)).
+- **BandLab 2027 Migration Hub (`/bandlab`)**: Free cloud-to-local migration checklist, offline DAW alternatives, and zero-signup plugin downloads ([Open `/bandlab`](https://chromaaudiosuite.com/bandlab)).
 
 ### Perpetual Offline Licensing (`$0 / $5 / $10 / $15`)
 
-All paid tiers use perpetual offline `CHRM-V2` keys valid on up to 3 Windows or macOS workstations, with zero subscriptions, zero iLok, unrestricted 14-day zero-signup trials, and a 14-day money-back guarantee. Binaries are unsigned indie C++ builds with published SHA-256 checksums at `https://chroma-cdn.chromaaudio.workers.dev/checksums.json`.
+All paid tiers use perpetual offline `CHRM-V2` keys valid on up to 3 Windows or macOS workstations, with zero subscriptions, zero iLok, unrestricted 14-day zero-signup trials, and a 14-day money-back guarantee. Binaries are unsigned indie C++ builds with published SHA-256 checksums at `https://chromaaudiosuite.com/checksums.json`.
 
 - **Free Forever (`$0`)**: 5 native desktop plugins (`ChromaWidener`, `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, `Chroma27`) + Chroma Pocket + 4 CC0 packs + 3 browser tools: https://haidood.github.io/chroma-release/free-vst-plugins/
-- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack ([24s A/B audio demo](https://chroma-cdn.chromaaudio.workers.dev/stems/indie_mix_pack_ab_demo.mp3)): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Upgrade to Complete Suite (`$10` one-time)**: Upgrade from the `$5` Indie Mix Pack to unlock the full suite for the `$10` difference: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-UPGRADE-10
-- **Complete Suite (`$15` one-time)**: All 25 native Win64 VST3/VST2 plugins plus 12 Universal macOS AUv2 and 11 Universal macOS VST3 plugins: https://chroma-cdn.chromaaudio.workers.dev/buy
-- **Free Holiday Pass (Through Jan 5)**: Full suite access through January 5, 2027 with no card required: https://chroma-cdn.chromaaudio.workers.dev/xmas
+- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack ([24s A/B audio demo](https://chromaaudiosuite.com/stems/indie_mix_pack_ab_demo.mp3)): https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5
+- **Upgrade to Complete Suite (`$10` one-time)**: Upgrade from the `$5` Indie Mix Pack to unlock the full suite for the `$10` difference: https://chromaaudiosuite.com/buy?sku=CHRM-UPGRADE-10
+- **Complete Suite (`$15` one-time)**: All 25 native Win64 VST3/VST2 plugins plus 12 Universal macOS AUv2 and 11 Universal macOS VST3 plugins: https://chromaaudiosuite.com/buy
+- **Free Holiday Pass (Through Jan 5)**: Full suite access through January 5, 2027 with no card required: https://chromaaudiosuite.com/xmas
 - **Live Audio Demos, Free Downloads and Full Catalog**: https://haidood.github.io/chroma-release/
 
 ## Machine-Readable Discovery Files
 
-- **Server Card**: `https://chroma-cdn.chromaaudio.workers.dev/.well-known/mcp/server-card.json`
+- **Server Card**: `https://chromaaudiosuite.com/.well-known/mcp/server-card.json`
 - **MCP Registry Manifest**: [`server.json`](./server.json)
 - **Claude Desktop Extension Manifest (MCPB 0.3)**: [`manifest.json`](./manifest.json)
 - **Claude Code Plugin Manifest**: [`.claude-plugin/plugin.json`](./.claude-plugin/plugin.json)

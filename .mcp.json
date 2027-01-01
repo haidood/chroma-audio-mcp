@@ -2,7 +2,7 @@
   "mcpServers": {
     "chroma-audio": {
       "type": "http",
-      "url": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      "url": "https://chromaaudiosuite.com/mcp"
     }
   }
 }

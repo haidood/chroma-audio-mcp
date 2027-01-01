@@ -2,14 +2,14 @@
 /**
  * chroma-audio-mcp: Zero-dependency Node 18+ JSON-RPC stdio-to-Streamable-HTTP bridge
  * Forwards MCP stdio JSON-RPC 2.0 traffic cleanly to the public read-only Chroma Audio
- * remote MCP server (default: https://chroma-cdn.chromaaudio.workers.dev/mcp).
+ * remote MCP server (default: https://chromaaudiosuite.com/mcp).
  *
  * License: MIT
  */
 
 import readline from "node:readline";
 
-const DEFAULT_MCP_URL = "https://chroma-cdn.chromaaudio.workers.dev/mcp";
+const DEFAULT_MCP_URL = "https://chromaaudiosuite.com/mcp";
 const PKG_VERSION = "1.2.0";
 const DEBUG = process.env.CHROMA_MCP_DEBUG === "1";
 
