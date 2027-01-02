@@ -3,7 +3,7 @@
   "name": "io.github.haidood/chroma-audio-mcp",
   "title": "Chroma Audio Suite MCP Server",
   "description": "25 Win64 + 12 macOS AU/11 VST3 plugins, 5 free plugins, Homebrew/Scoop, 4 CC0 packs, $0/$5/$15.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "websiteUrl": "https://haidood.github.io/chroma-release/",
   "repository": {
     "url": "https://github.com/haidood/chroma-audio-mcp",

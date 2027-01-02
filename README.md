@@ -195,3 +195,10 @@ All paid tiers use perpetual offline `CHRM-V2` keys valid on up to 3 Windows or 
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+## v1.3.0 Studio Tools & Official Winget
+
+- `studio_bpm_and_key_math`: Exact delay times (ms), LFO sync rates (Hz), bus compressor release timing, reverb decay windows, and tuned 808/sub fundamental frequencies (Hz) for any BPM and key.
+- `get_live_audio_demos_and_mix_lab`: Live Before/After studio demos, full-length masters, Midnight 2027 CC0 pack, and zero-upload Mix Lab (`https://mixlab.chromaaudiosuite.com/`).
+- Official Microsoft Winget: `winget install ChromaAudio.ChromaAudioSuite`
+- Verified live in Cloudflare AI Playground (`https://playground.ai.cloudflare.com/models` -> Custom MCP -> `https://chromaaudiosuite.com/mcp`).
