@@ -202,3 +202,8 @@ MIT. See [LICENSE](./LICENSE).
 - `get_live_audio_demos_and_mix_lab`: Live Before/After studio demos, full-length masters, Midnight 2027 CC0 pack, and zero-upload Mix Lab (`https://mixlab.chromaaudiosuite.com/`).
 - Official Microsoft Winget: `winget install ChromaAudio.ChromaAudioSuite`
 - Verified live in Cloudflare AI Playground (`https://playground.ai.cloudflare.com/models` -> Custom MCP -> `https://chromaaudiosuite.com/mcp`).
+
+## v1.4.0 Chroma Architect & C++ VST Auditor
+
+- `audit_vst_cpp_snippet`: Sandboxed static analyzer for C++ VST2/VST3 snippets catching audio-thread heap allocations, mutexes/I/O, `effClose` `delete effect` crashes, `GdiplusShutdown` loader-lock deadlocks, `SW_MINIMIZE` Ableton MDI breaks, raw chunk `sscanf`/`strchr` UB, and per-frame GDI+ allocations.
+- `get_chroma_dsp_playbook`: Structured C++ VST2/VST3 DSP, ADAA/Regalia-Mitra/FDN math, BIBO feedback bounds, and double-buffered GUI invariants.
